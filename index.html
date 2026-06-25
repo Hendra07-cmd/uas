@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlySky - Pemesanan Tiket Pesawat Online</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>Fly<span>Sky</span></h1>
+            </div>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="#home" class="active">Beranda</a></li>
+                    <li><a href="#booking">Cari Tiket</a></li>
+                    <li><a href="#promo">Promo</a></li>
+                    <li><a href="#destination">Destinasi</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h2>Jelajahi Dunia Bersama Kami</h2>
+                <p>Temukan tiket pesawat dengan harga terbaik dan layanan ternyaman ke berbagai destinasi impian Anda.</p>
+                <a href="#booking" class="btn-primary">Pesan Sekarang</a>
+            </div>
+        </section>
+
+        <section id="booking" class="booking-section">
+            <div class="section-title">
+                <h3>Cari Penerbangan</h3>
+                <p>Isi detail perjalanan Anda untuk menemukan harga tiket terbaik</p>
+            </div>
+            
+            <form class="booking-form" onsubmit="event.preventDefault(); alert('Mencari penerbangan terbaik untuk Anda...');">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="asal">Kota Asal</label>
+                        <select id="asal" required>
+                            <option value="">Pilih Kota Asal</option>
+                            <option value="Jakarta">Jakarta (CGK)</option>
+                            <option value="Surabaya">Surabaya (SUB)</option>
+                            <option value="Bali">Bali (DPS)</option>
+                            <option value="Medan">Medan (KNO)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tujuan">Kota Tujuan</label>
+                        <select id="tujuan" required>
+                            <option value="">Pilih Kota Tujuan</option>
+                            <option value="Singapura">Singapura (SIN)</option>
+                            <option value="Tokyo">Tokyo (NRT)</option>
+                            <option value="Sydney">Sydney (SYD)</option>
+                            <option value="London">London (LHR)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pergi">Tanggal Pergi</label>
+                        <input type="date" id="pergi" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pulang">Tanggal Pulang (Opsional)</label>
+                        <input type="date" id="pulang">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kelas">Kelas Kabin</label>
+                        <select id="kelas">
+                            <option value="Ekonomi">Ekonomi</option>
+                            <option value="Bisnis">Bisnis</option>
+                            <option value="First">First Class</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group form-btn-container">
+                        <button type="submit" class="btn-search">Cari Penerbangan</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+        <section id="promo" class="promo-section">
+            <div class="section-title">
+                <h3>Promo Spesial Hari Ini</h3>
+                <p>Gunakan kode promo dan nikmati diskon perjalanan luar biasa</p>
+            </div>
+            
+            <div class="card-grid">
+                <div class="promo-card">
+                    <div class="promo-badge">Diskon 20%</div>
+                    <h4>Liburan Seru Domestik</h4>
+                    <p>Terbang hemat ke Bali, Labuan Bajo, dan Raja Ampat dengan maskapai pilihan.</p>
+                    <div class="promo-code">Kode: <strong>FLYDOMESTIK</strong></div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">Cashback 15%</div>
+                    <h4>Jelajah Asia Timur</h4>
+                    <p>Dapatkan cashback spesial untuk rute penerbangan ke Tokyo, Seoul, dan Taipei.</p>
+                    <div class="promo-code">Kode: <strong>FLYASIA</strong></div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">Hemat Mudik</div>
+                    <h4>Pesan Lebih Awal</h4>
+                    <p>Amankan kursi penerbangan Anda jauh-jauh hari dengan jaminan harga terendah.</p>
+                    <div class="promo-code">Kode: <strong>FLYMUDIK</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="destination" class="destination-section">
+            <div class="section-title">
+                <h3>Destinasi Populer</h3>
+                <p>Inspirasi tempat liburan paling favorit pilihan wisatawan</p>
+            </div>
+            <div class="destination-grid">
+                <div class="dest-card">
+                    <img src="img/Screenshot 2026-06-25 135150.png" alt="100">
+                    <div class="dest-info">
+                        <h5>Raja Ampat, Indonesia</h5>
+                        <p>Mulai dari <span class="price">Rp 2.450.000</span></p>
+                    </div>
+                </div>
+                <div class="dest-card">
+                    <img src="img/Screenshot 2026-06-25 135310.png" alt="100">
+                    <div class="dest-info">
+                        <h5>Tokyo, Jepang</h5>
+                        <p>Mulai dari <span class="price">Rp 5.800.000</span></p>
+                    </div>
+                </div>
+                <div class="dest-card">
+                    <img src="img/Screenshot 2026-06-25 135429.png" alt="100">
+                    <div class="dest-info">
+                        <h5>Sydney, Australia</h5>
+                        <p>Mulai dari <span class="price">Rp 6.120.000</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>Fly<span>Sky</span></h3>
+                <p>Solusi terbaik untuk kenyamanan perjalanan udara Anda di seluruh dunia.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Tautan Langsung</h4>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#booking">Cari Tiket</a></li>
+                    <li><a href="#promo">Promo</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact" id="contact">
+                <h4>Hubungi Kami</h4>
+                <p>Email: support@flysky.com</p>
+                <p>Telepon: (083131240099)</p>
+                <p>Alamat: Jl. Penerbangan No. 45, Jakarta</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FlySky Ticket System. Ujian Akhir Semester - Pemrograman Web Dasar.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
